@@ -1,0 +1,68 @@
+# Glossário ou vocabulário da disciplina
+ - Neste arquivo, são armazenadas palavras ou expressões estudadas na disciplina, com uma breve descrição delas
+
+## Palavras ou expressões
+ - conjuto de elementos que enteragem entre si em prol de selecionar e fazer funcionar uma arquitetura
+
+### Tarefas
+
+ ## tarefa 1 - aula 3
+ Realisar uma pesquisa (em IA generativa ou livros da area) sobre conceitos ligados aos moledelos de aruitetura de softwere:
+ - PaaS
+ - LaaS
+ - SaaS
+ - FaaS
+ - DaaS
+ - DSaaS
+ - CEcaaS
+ Para cada um deles, apresentar?
+  - breve descrição (o que e para que serve)
+  - um exemplo de mercado
+
+####
+ ## PaaS - Platform as a Service
+  - Modelo de computação em nuvem que fornece uma platafor para desenvolvimento, teste e emplantação de aplicações, sem que
+    o desenvolvedor gerenciar servidos, sistemas operacionais ou infraestrutura. Serve para facilitar o desenvolvimento de
+    softwares, permitindo que os programadores foquem apenas no código.
+  # Exemplo de mercado:
+      - Google – Google App Engine
+      -  Microsoft – Azure App Service
+ ## LaaS - Infrastructure as a Service
+  - Modelo que oferece infraestrutura de Ti pela internet, como servidores virtuais. armazenamento e redes. Permite que
+  - empressas utilizem recursos computacionais sem precisar comprar ou manter hardwere físico.
+  # Exemplo de mercado:
+      - Amazon - Amazon EC2
+      -  IBM - IBM Cloud
+ ## SaaS - Software as a Service
+  - Modelo em que o software é disponibilizado pela internet, sendo acessado pelo navegador ou aplicativo, sem necessidade
+    de instalação local.Serve ára facilitar o acesso a sistemas completos sem precisar instalar ou manter programas.
+  # Exemplo de mercado:
+      - Google Docs
+      - Salesforce
+ ## FaaS - Function as a Service
+  - Modelo de computação em nuvem em que o desenvolvedor executa funções ou pequenos trecho de código sob demanda, sem
+    gerenciar servidores. Executar código apenas quando necessário, pagando somente pelo tempo de execução.
+ # Exemplo de mercado:
+      - Amazon - AWS Lambda
+      - Google - Cloud Functions
+ ## DaaS Desktop as a Service
+  - Modelo que fornece computadores virtuais completos na nuvem, permitindo acessar um desktop remoto pela internet. Permite
+    que usuários utilizem um ambiente de trabalho virtual em qualquer dispositivo.
+  # Exemplo de mercado:
+      -  Amazon - WorkSpaces
+      -  Microsoft - Windows 365
+ ## DSaaS - Data Science as a Service
+  -  Serviço em nuvem que oferece ferramentas de análise de dados, machine learning e inteligência artificial sem
+     necessidade de instalar enfraestrutura local. Serve para que empressas realizem análise de dados e criem modelos de IA.
+     Permite que empressas realizem análise de dados e criem modelos de com mais facilidade.
+     com mais facilidade.
+  # Exemplo de mercado:
+      - IBM - Watson Studio
+      - Google - Vertex AI
+ ## CEcaaS - Confidential COmputing as a Service
+  - Modelo de serviço que oferece computação confidencial na nuvem, protegendo dados mesmo durante o processamento. Serve
+    para garantir maior segurança e privacidade para dados sensíveis utilizados em aplicações. Garante maior segurança e
+    privacidade para dados sensíveis utilizados em aplicações na nuvem.
+  # Exemplo de mercado:
+      - Microsoft - Azure Confidential Computing
+      - Google - Confifential VMs
