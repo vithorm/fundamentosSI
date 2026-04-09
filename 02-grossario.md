@@ -66,3 +66,17 @@
   # Exemplo de mercado:
       - Microsoft - Azure Confidential Computing
       - Google - Confifential VMs
+
+
+
+## Computação em Nuvem:
+- Computação em nuvem é um modelo de fornecimento de recursos computacionais (como servidores, armazenamento, redes e softwares) pela internet, permitindo acesso sob demanda, escalabilidade e pagamento conforme o uso, sem a necessidade de infraestrutura física local .
+
+## Internet das Coisas (IoT):
+- A Internet das Coisas é um conceito que conecta objetos físicos (como sensores, dispositivos e máquinas) à internet, permitindo que coletem, compartilhem e processem dados automaticamente, integrando o mundo físico ao digital e possibilitando automação e tomada de decisão inteligente .
+
+## Sistemas Pervasivos e Ubíquos:
+- Sistemas pervasivos ou ubíquos são sistemas computacionais integrados ao ambiente e ao cotidiano das pessoas de forma invisível e contínua, utilizando dispositivos conectados e sensíveis ao contexto para fornecer serviços em qualquer lugar e momento, sem exigir interação direta constante do usuário (conceito ligado à computação ubíqua e IoT).
+
+## IoT (Internet das Coisas – reforço conceitual aplicado):
+- No contexto prático, IoT refere-se à aplicação dessas tecnologias em cenários reais, como casas inteligentes, cidades conectadas e indústria 4.0, onde dispositivos interagem entre si e com sistemas na nuvem para monitorar, automatizar processos e otimizar recursos com base em dados em tempo real.
