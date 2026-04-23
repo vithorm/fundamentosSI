@@ -80,3 +80,9 @@
 
 ## IoT (Internet das Coisas – reforço conceitual aplicado):
 - No contexto prático, IoT refere-se à aplicação dessas tecnologias em cenários reais, como casas inteligentes, cidades conectadas e indústria 4.0, onde dispositivos interagem entre si e com sistemas na nuvem para monitorar, automatizar processos e otimizar recursos com base em dados em tempo real.
+
+
+## O que é metodologia e técnica:
+
+- Uma metodologia é o conjunto organizado de princípios, etapas e estratégias que orientam como um trabalho ou estudo deve ser conduzido do início ao fim. Ela define o “caminho” geral, ou seja, a lógica e a estrutura que guiam o processo.
+ - Uma técnica, por outro lado, é a forma prática e específica de executar uma tarefa dentro dessa metodologia. É o “como fazer” em nível operacional, envolvendo procedimentos concretos aplicados para alcançar um resultado.
